@@ -21,3 +21,9 @@
 - Revert customization changes to the buttons.
 - Update extension dependencies.
 - Better performance?
+
+## [0.2.1]
+
+- Update dependencies.
+- Remove testing libs as there's no tests.
+- Update README.

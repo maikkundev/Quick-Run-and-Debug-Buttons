@@ -7,7 +7,7 @@
     "type": "git",
     "url": "https://github.com/maikkundev/Quick-Run-and-Debug-Buttons.git"
   },
-  "version": "0.2.0",
+  "version": "0.2.1",
   "engines": {
     "vscode": "^1.100.0"
   },
@@ -51,21 +51,18 @@
     "watch": "tsc -watch -p ./",
     "pretest": "npm run compile && npm run lint",
     "lint": "eslint src --ext ts",
-    "test": "node ./out/test/runTest.js",
     "package": "pnpm vsce package --no-dependencies",
     "publish": "pnpm vsce publish --no-dependencies"
   },
   "devDependencies": {
     "@types/glob": "^8.1.0",
-    "@types/mocha": "^10.0.10",
     "@types/node": "22.15.18",
-    "@types/vscode": "^1.100.0",
-    "@typescript-eslint/eslint-plugin": "^8.32.1",
-    "@typescript-eslint/parser": "^8.32.1",
+    "@types/vscode": "^1.106.1",
+    "@typescript-eslint/eslint-plugin": "^8.49.0",
+    "@typescript-eslint/parser": "^8.49.0",
     "@vscode/test-electron": "^2.5.2",
-    "eslint": "^9.27.0",
-    "glob": "^11.0.2",
-    "mocha": "^11.3.0",
-    "typescript": "^5.8.3"
+    "eslint": "^9.39.1",
+    "glob": "^11.1.0",
+    "typescript": "^5.9.3"
   }
 }
